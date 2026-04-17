@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF6B35;
+  --color-secondary: #004E89;
+  --color-accent: #06D6A0;
+  --color-bg-light: #FDF7F2;
+  --color-card-white: #FFFFFF;
+  --color-text-dark: #1A1A1B;
+  --color-text-muted: #666666;
+  --color-flag-red: #CE1126;
+  --color-flag-green: #006B3F;
+  --color-flag-yellow: #FCD116;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-200 text-text-dark transition-colors duration-300;
+  }
+}
+
+.translation-bubble {
+  @apply relative p-5 rounded-3xl shadow-sm bg-card-white border-l-[5px];
+}
+
+.bubble-twi {
+  @apply border-flag-green rounded-bl-[4px];
+}
+
+.bubble-eng {
+  @apply border-secondary self-end rounded-br-[4px] bg-blue-50;
+}
+

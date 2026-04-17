@@ -1,0 +1,6 @@
+{
+  "name": "Akwaaba Translate",
+  "description": "Real-time Twi ↔ English voice translator for Ghana with offline support and conversation mode.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["speech_to_text", "text_to_speech", "translation"]
+}
